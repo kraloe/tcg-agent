@@ -1,0 +1,10 @@
+.venv/
+.env
+.streamlit/secrets.toml
+data/chroma_db/
+data/raw/ygoprodeck_cards.json
+data/traces/
+data/eval/latest_report.json
+__pycache__/
+*.pyc
+.pytest_cache/

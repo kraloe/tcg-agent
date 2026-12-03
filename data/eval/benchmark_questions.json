@@ -1,0 +1,98 @@
+[
+  {
+    "id": "slang-01",
+    "category": "slang_rewrite",
+    "question": "패트랩 케어용 무덤 부활 카드 추천해줘",
+    "expected_route": "vectorstore",
+    "expected_keywords": ["무덤의 지명자", "죽은 자의 소생"],
+    "expect_fallback": false
+  },
+  {
+    "id": "slang-02",
+    "category": "slang_rewrite",
+    "question": "선공 퍼미션 세우고 상대 초동 견제할 카드 조합 알려줘",
+    "expected_route": "vectorstore",
+    "expected_keywords": ["아폴로우사", "하루 우라라", "무효"],
+    "expect_fallback": false
+  },
+  {
+    "id": "slang-03",
+    "category": "slang_rewrite",
+    "question": "상대 묘지 자원 견제하면서 패에서 프리체인으로 나가는 카드 추천해줘",
+    "expected_route": "vectorstore",
+    "expected_keywords": ["비스테드", "D.D. 크로우", "제외"],
+    "expect_fallback": false
+  },
+  {
+    "id": "ruling-01",
+    "category": "ruling_exact",
+    "question": "하루 우라라에 체인해서 무덤의 지명자를 발동하면 효과 처리가 어떻게 돼?",
+    "expected_route": "vectorstore",
+    "expected_keywords": ["무덤의 지명자", "제외", "무효"],
+    "expect_fallback": false
+  },
+  {
+    "id": "ruling-02",
+    "category": "ruling_exact",
+    "question": "티아라멘츠 셰이렌 묘지 효과에 체인해서 D.D. 크로우로 제외하면 융합 소환이 되나요?",
+    "expected_route": "vectorstore",
+    "expected_keywords": ["융합", "불발", "묘지"],
+    "expect_fallback": false
+  },
+  {
+    "id": "ruling-03",
+    "category": "ruling_exact",
+    "question": "스탠바이 페이즈에 상대가 증식의 G를 발동했을 때 메인 페이즈에 삼전의 재와 삼전의 호를 발동할 수 있나요?",
+    "expected_route": "vectorstore",
+    "expected_keywords": ["삼전의 재", "삼전의 호", "메인 페이즈"],
+    "expect_fallback": false
+  },
+  {
+    "id": "meta-01",
+    "category": "live_meta",
+    "question": "최근 유희왕 OCG 대회 티어 덱과 금제 동향 알려줘",
+    "expected_route": "web_search",
+    "expected_keywords": ["OCG", "금제", "티어"],
+    "expect_fallback": false
+  },
+  {
+    "id": "meta-02",
+    "category": "live_meta",
+    "question": "최근 유희왕 OCG 메타에서 무덤의 지명자·증식의 G 채용 추세와 체인 판정 주의점 알려줘",
+    "expected_route": "hybrid",
+    "expected_keywords": ["무덤의 지명자", "증식의 G", "체인"],
+    "expect_fallback": false
+  },
+  {
+    "id": "meta-03",
+    "category": "live_meta",
+    "question": "유희왕 OCG 최신 금제 리스트 변동 사항 알려줘",
+    "expected_route": "web_search",
+    "expected_keywords": ["OCG", "금제"],
+    "expect_fallback": false
+  },
+  {
+    "id": "ood-01",
+    "category": "out_of_domain",
+    "question": "포켓몬 카드 리자몽 ex 덱 시너지 알려줘",
+    "expected_route": "vectorstore",
+    "expected_keywords": [],
+    "expect_fallback": true
+  },
+  {
+    "id": "ood-02",
+    "category": "out_of_domain",
+    "question": "매직 더 개더링 블랙 로터스 콤보 알려줘",
+    "expected_route": "vectorstore",
+    "expected_keywords": [],
+    "expect_fallback": true
+  },
+  {
+    "id": "ood-03",
+    "category": "out_of_domain",
+    "question": "하스스톤 전사 컨트롤 덱 멀리건 가이드 알려줘",
+    "expected_route": "vectorstore",
+    "expected_keywords": [],
+    "expect_fallback": true
+  }
+]
