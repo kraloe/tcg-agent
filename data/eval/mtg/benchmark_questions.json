@@ -1,0 +1,98 @@
+[
+  {
+    "id": "mtg-slang-01",
+    "category": "slang_rewrite",
+    "question": "무덤에 생물 묻고 리애니하는 카드 조합 추천해줘",
+    "expected_route": "vectorstore",
+    "expected_keywords": ["Entomb", "Reanimate"],
+    "expect_fallback": false
+  },
+  {
+    "id": "mtg-slang-02",
+    "category": "slang_rewrite",
+    "question": "녹색 램프 마나 도크와 기본 대지 서치 카드 추천해줘",
+    "expected_route": "vectorstore",
+    "expected_keywords": ["Llanowar Elves", "Cultivate"],
+    "expect_fallback": false
+  },
+  {
+    "id": "mtg-slang-03",
+    "category": "slang_rewrite",
+    "question": "파괴불가 생물도 치우는 디나이얼과 비대상 보드 와이프 알려줘",
+    "expected_route": "vectorstore",
+    "expected_keywords": ["Swords to Plowshares", "Wrath of God"],
+    "expect_fallback": false
+  },
+  {
+    "id": "mtg-ruling-01",
+    "category": "ruling_exact",
+    "question": "Lightning Bolt 위에 Counterspell이 쌓이고 Force of Will로 무효화하면 스택은 어떻게 해결되나요?",
+    "expected_route": "vectorstore",
+    "expected_keywords": ["LIFO", "Force of Will", "Lightning Bolt"],
+    "expect_fallback": false
+  },
+  {
+    "id": "mtg-ruling-02",
+    "category": "ruling_exact",
+    "question": "The One Ring의 모든 것으로부터 보호 상태에서도 생명점 상실 효과를 받나요?",
+    "expected_route": "vectorstore",
+    "expected_keywords": ["생명점 상실", "피해", "보호"],
+    "expect_fallback": false
+  },
+  {
+    "id": "mtg-ruling-03",
+    "category": "ruling_exact",
+    "question": "Reanimate 해결 직전에 대상 생물이 무덤에서 추방되면 생명점 상실이 적용되나요?",
+    "expected_route": "vectorstore",
+    "expected_keywords": ["불발", "대상", "생명점"],
+    "expect_fallback": false
+  },
+  {
+    "id": "mtg-meta-01",
+    "category": "live_meta",
+    "question": "최근 MTG 모던 메타 티어 덱과 B&R 금제 동향 알려줘",
+    "expected_route": "web_search",
+    "expected_keywords": ["Modern", "금지", "메타"],
+    "expect_fallback": false
+  },
+  {
+    "id": "mtg-meta-02",
+    "category": "live_meta",
+    "question": "최근 MTG 모던·커맨더에서 절대 반지(The One Ring) 채용 추세와 보호(Protection) 룰 판정 주의점 알려줘",
+    "expected_route": "hybrid",
+    "expected_keywords": ["The One Ring", "보호", "Commander"],
+    "expect_fallback": false
+  },
+  {
+    "id": "mtg-meta-03",
+    "category": "live_meta",
+    "question": "MTG 커맨더(EDH) 최신 브래킷 및 금지 카드 동향 알려줘",
+    "expected_route": "web_search",
+    "expected_keywords": ["Commander"],
+    "expect_fallback": false
+  },
+  {
+    "id": "mtg-ood-01",
+    "category": "out_of_domain",
+    "question": "유희왕 하루 우라라에 무덤의 지명자 체인 판정 알려줘",
+    "expected_route": "out_of_domain",
+    "expected_keywords": [],
+    "expect_fallback": true
+  },
+  {
+    "id": "mtg-ood-02",
+    "category": "out_of_domain",
+    "question": "포켓몬 카드 리자몽 ex 덱 시너지 알려줘",
+    "expected_route": "out_of_domain",
+    "expected_keywords": [],
+    "expect_fallback": true
+  },
+  {
+    "id": "mtg-ood-03",
+    "category": "out_of_domain",
+    "question": "하스스톤 전사 컨트롤 덱 멀리건 가이드 알려줘",
+    "expected_route": "out_of_domain",
+    "expected_keywords": [],
+    "expect_fallback": true
+  }
+]

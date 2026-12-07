@@ -1,0 +1,98 @@
+[
+  {
+    "id": "pkmn-slang-01",
+    "category": "slang_rewrite",
+    "question": "리자몽 ex 2진화 사탕 진화와 에너지 가속 카드 조합 추천해줘",
+    "expected_route": "vectorstore",
+    "expected_keywords": ["리자몽 ex", "이상한 사탕", "연옥 지배"],
+    "expect_fallback": false
+  },
+  {
+    "id": "pkmn-slang-02",
+    "category": "slang_rewrite",
+    "question": "프라이즈 열세일 때 쓰는 카운터 보스 교체 아이템과 에이스 스펙 추천해줘",
+    "expected_route": "vectorstore",
+    "expected_keywords": ["카운터 캐처", "프라임 캐처"],
+    "expect_fallback": false
+  },
+  {
+    "id": "pkmn-slang-03",
+    "category": "slang_rewrite",
+    "question": "내 포켓몬 기절 후 패 보충하는 시스템 포켓몬과 트래시 회수 아이템 알려줘",
+    "expected_route": "vectorstore",
+    "expected_keywords": ["키치키기스 ex", "밤의 들것"],
+    "expect_fallback": false
+  },
+  {
+    "id": "pkmn-ruling-01",
+    "category": "ruling_exact",
+    "question": "선공 첫 번째 차례에 서포트 사용, 이상한 사탕 진화, 기술 공격이 가능한가요?",
+    "expected_route": "vectorstore",
+    "expected_keywords": ["선공", "서포트", "불가"],
+    "expect_fallback": false
+  },
+  {
+    "id": "pkmn-ruling-02",
+    "category": "ruling_exact",
+    "question": "상대 벤치의 테라스탈 리자몽 ex에게 드래펄트 ex의 팬텀 다이브로 데미지 카운터를 올릴 수 있나요?",
+    "expected_route": "vectorstore",
+    "expected_keywords": ["테라스탈", "데미지 카운터", "올릴 수"],
+    "expect_fallback": false
+  },
+  {
+    "id": "pkmn-ruling-03",
+    "category": "ruling_exact",
+    "question": "네스트볼로 벤치에 낸 포켓몬의 '패에서 벤치로 내보냈을 때' 특성이 발동하나요?",
+    "expected_route": "vectorstore",
+    "expected_keywords": ["네스트볼", "발동하지", "패에서"],
+    "expect_fallback": false
+  },
+  {
+    "id": "pkmn-meta-01",
+    "category": "live_meta",
+    "question": "최근 포켓몬 카드 스탠다드 대회 티어 덱과 메타 동향 알려줘",
+    "expected_route": "web_search",
+    "expected_keywords": ["스탠다드", "티어"],
+    "expect_fallback": false
+  },
+  {
+    "id": "pkmn-meta-02",
+    "category": "live_meta",
+    "question": "최근 포켓몬 TCG 메타에서 드래펄트 ex 채용 추세와 테라스탈 벤치 데미지 카운터 판정 주의점 알려줘",
+    "expected_route": "hybrid",
+    "expected_keywords": ["드래펄트 ex", "테라스탈", "데미지 카운터"],
+    "expect_fallback": false
+  },
+  {
+    "id": "pkmn-meta-03",
+    "category": "live_meta",
+    "question": "포켓몬 TCG 최신 레귤레이션 로테이션 일정 및 변동 사항 알려줘",
+    "expected_route": "web_search",
+    "expected_keywords": ["레귤레이션", "스탠다드"],
+    "expect_fallback": false
+  },
+  {
+    "id": "pkmn-ood-01",
+    "category": "out_of_domain",
+    "question": "유희왕 하루 우라라에 무덤의 지명자 체인 판정 알려줘",
+    "expected_route": "out_of_domain",
+    "expected_keywords": [],
+    "expect_fallback": true
+  },
+  {
+    "id": "pkmn-ood-02",
+    "category": "out_of_domain",
+    "question": "매직 더 개더링 Lightning Bolt 스택 LIFO 판정 알려줘",
+    "expected_route": "out_of_domain",
+    "expected_keywords": [],
+    "expect_fallback": true
+  },
+  {
+    "id": "pkmn-ood-03",
+    "category": "out_of_domain",
+    "question": "하스스톤 전사 컨트롤 덱 멀리건 가이드 알려줘",
+    "expected_route": "out_of_domain",
+    "expected_keywords": [],
+    "expect_fallback": true
+  }
+]

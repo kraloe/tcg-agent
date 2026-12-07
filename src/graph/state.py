@@ -28,3 +28,6 @@ class TCGState(_TCGStateRequired, total=False):
     insufficient_evidence: bool
     route: str
     route_reason: str
+    chat_history: list[dict[str, str]]
+    token_usage: dict[str, int]
+    estimated_cost_usd: float

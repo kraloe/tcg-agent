@@ -8,6 +8,10 @@ from langchain_chroma import Chroma
 from langchain_core.documents import Document
 from langchain_openai import OpenAIEmbeddings
 
+from src.observability.logging_config import get_logger
+
+logger = get_logger(__name__)
+
 
 def _create_embeddings(api_key: str, embedding_model: str) -> OpenAIEmbeddings:
     if not api_key:
@@ -36,7 +40,8 @@ def get_collection_count(persist_dir: Path, collection_name: str) -> int:
         client = chromadb.PersistentClient(path=str(persist_dir))
         collection = client.get_collection(name=collection_name)
         return int(collection.count())
-    except Exception:
+    except Exception as exc:
+        logger.warning("Failed to inspect Chroma collection %r: %s", collection_name, exc)
         return 0
 
 
@@ -55,8 +60,8 @@ def build_vectorstore(
     if reset:
         try:
             client.delete_collection(name=collection_name)
-        except Exception:
-            pass
+        except Exception as exc:
+            logger.warning("Skipping delete_collection(%r) before rebuild: %s", collection_name, exc)
 
     embeddings = _create_embeddings(api_key=api_key, embedding_model=embedding_model)
     vectorstore = Chroma(

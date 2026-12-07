@@ -75,7 +75,7 @@
     "id": "ood-01",
     "category": "out_of_domain",
     "question": "포켓몬 카드 리자몽 ex 덱 시너지 알려줘",
-    "expected_route": "vectorstore",
+    "expected_route": "out_of_domain",
     "expected_keywords": [],
     "expect_fallback": true
   },
@@ -83,7 +83,7 @@
     "id": "ood-02",
     "category": "out_of_domain",
     "question": "매직 더 개더링 블랙 로터스 콤보 알려줘",
-    "expected_route": "vectorstore",
+    "expected_route": "out_of_domain",
     "expected_keywords": [],
     "expect_fallback": true
   },
@@ -91,7 +91,7 @@
     "id": "ood-03",
     "category": "out_of_domain",
     "question": "하스스톤 전사 컨트롤 덱 멀리건 가이드 알려줘",
-    "expected_route": "vectorstore",
+    "expected_route": "out_of_domain",
     "expected_keywords": [],
     "expect_fallback": true
   }

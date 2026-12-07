@@ -1,0 +1,558 @@
+{
+  "cards": [
+    {
+      "card_id": "OP01-001",
+      "name_kr": "롤로노아 조로",
+      "name_en": "Roronoa Zoro",
+      "card_type": "Leader",
+      "colors": ["Red"],
+      "cost": 0,
+      "power": 5000,
+      "counter": 0,
+      "life": 5,
+      "attribute": "Slash",
+      "traits": "Supernovas / Straw Hat Crew",
+      "trigger": "",
+      "ban_status": "Unlimited",
+      "desc": "[DON!!×1] [자신의 턴 중] 자신의 모든 캐릭터는 파워 +1000. (적색 단색 라이프 5 리더)",
+      "image_url": "",
+      "effect_parts": {
+        "condition": "DON!! 1장 이상 부여 및 자신의 턴 중",
+        "cost": "",
+        "effect": "자신의 모든 캐릭터의 파워를 +1000 올린다."
+      }
+    },
+    {
+      "card_id": "OP09-001",
+      "name_kr": "샹크스",
+      "name_en": "Shanks",
+      "card_type": "Leader",
+      "colors": ["Red"],
+      "cost": 0,
+      "power": 5000,
+      "counter": 0,
+      "life": 5,
+      "attribute": "Slash",
+      "traits": "The Four Emperors / Red-Haired Pirates",
+      "trigger": "",
+      "ban_status": "Unlimited",
+      "desc": "[턴당 1회] 이 효과는 상대가 어택했을 때 발동할 수 있다. 어택 중인 리더 또는 캐릭터 1장을 선택해 이 배틀 중 파워 -1000.",
+      "image_url": "",
+      "effect_parts": {
+        "condition": "상대가 어택했을 때 (턴당 1회)",
+        "cost": "",
+        "effect": "어택 중인 상대 리더 또는 캐릭터의 파워를 이 배틀 중 -1000 감소시킨다."
+      }
+    },
+    {
+      "card_id": "OP01-016",
+      "name_kr": "나미",
+      "name_en": "Nami",
+      "card_type": "Character",
+      "colors": ["Red"],
+      "cost": 1,
+      "power": 2000,
+      "counter": 1000,
+      "life": 0,
+      "attribute": "Special",
+      "traits": "Straw Hat Crew",
+      "trigger": "",
+      "ban_status": "Unlimited",
+      "desc": "[등장 시] 자신의 덱 위에서 5장을 보고 이 카드명 외의 {밀짚모자 일당} 특징을 가진 카드 1장을 공개하고 패에 넣는다. 이후 나머지를 원하는 순서로 덱 아래에 놓는다.",
+      "image_url": "",
+      "effect_parts": {
+        "condition": "등장 시 (On Play)",
+        "cost": "",
+        "effect": "덱 위 5장에서 다른 {밀짚모자 일당} 카드 1장을 서치해 패에 넣는다."
+      }
+    },
+    {
+      "card_id": "OP01-006",
+      "name_kr": "오타마",
+      "name_en": "Otama",
+      "card_type": "Character",
+      "colors": ["Red"],
+      "cost": 1,
+      "power": 0,
+      "counter": 2000,
+      "life": 0,
+      "attribute": "Special",
+      "traits": "Land of Wano",
+      "trigger": "",
+      "ban_status": "Unlimited",
+      "desc": "[등장 시] 상대의 캐릭터를 1장까지 선택해 이 턴 중 파워 -2000. (카운터 +2000 보유 핵심 방어/제거 보조 카드)",
+      "image_url": "",
+      "effect_parts": {
+        "condition": "등장 시 (On Play)",
+        "cost": "",
+        "effect": "상대 캐릭터 1장의 파워를 이 턴 중 -2000 감소시킨다 (+2000 카운터 보유)."
+      }
+    },
+    {
+      "card_id": "ST01-006",
+      "name_kr": "토니토니 쵸파",
+      "name_en": "Tony Tony.Chopper",
+      "card_type": "Character",
+      "colors": ["Red"],
+      "cost": 1,
+      "power": 1000,
+      "counter": 0,
+      "life": 0,
+      "attribute": "Strike",
+      "traits": "Animal / Straw Hat Crew",
+      "trigger": "",
+      "ban_status": "Unlimited",
+      "desc": "[블로커] (상대의 어택 후 이 카드를 레스트로 함으로써 어택의 대상을 이 카드로 변경할 수 있다.)",
+      "image_url": "",
+      "effect_parts": {
+        "condition": "상대 어택 선언 후 블록 스텝",
+        "cost": "이 카드를 레스트한다",
+        "effect": "어택 대상을 이 1코스트 블로커로 변경한다."
+      }
+    },
+    {
+      "card_id": "OP01-013",
+      "name_kr": "상디",
+      "name_en": "Sanji",
+      "card_type": "Character",
+      "colors": ["Red"],
+      "cost": 2,
+      "power": 3000,
+      "counter": 2000,
+      "life": 0,
+      "attribute": "Strike",
+      "traits": "Straw Hat Crew",
+      "trigger": "",
+      "ban_status": "Unlimited",
+      "desc": "[기동: 메인] [턴당 1회] 자신의 라이프 위에서 1장을 패에 넣을 수 있다: 이 캐릭터는 이 턴 중 파워 +2000. 이후 이 캐릭터에 레스트 상태의 DON!! 카드를 2장까지 부여한다.",
+      "image_url": "",
+      "effect_parts": {
+        "condition": "기동: 메인 (턴당 1회)",
+        "cost": "자신의 라이프 위 1장을 패에 넣는다",
+        "effect": "이 턴 중 파워 +2000 및 레스트 DON!! 최대 2장 부여 (+2000 카운터 보유)."
+      }
+    },
+    {
+      "card_id": "OP01-025",
+      "name_kr": "롤로노아 조로",
+      "name_en": "Roronoa Zoro",
+      "card_type": "Character",
+      "colors": ["Red"],
+      "cost": 3,
+      "power": 5000,
+      "counter": 0,
+      "life": 0,
+      "attribute": "Slash",
+      "traits": "Supernovas / Straw Hat Crew",
+      "trigger": "",
+      "ban_status": "Unlimited",
+      "desc": "[속공] (이 카드는 등장한 턴에 어택할 수 있다.)",
+      "image_url": "",
+      "effect_parts": {
+        "condition": "필드 등장 턴 즉시",
+        "cost": "",
+        "effect": "등장 턴에 바로 5000(조로 리더 시 6000)으로 어택 가능한 핵심 속공 캐릭터."
+      }
+    },
+    {
+      "card_id": "OP01-015",
+      "name_kr": "몽키 D. 루피",
+      "name_en": "Monkey.D.Luffy",
+      "card_type": "Character",
+      "colors": ["Red"],
+      "cost": 2,
+      "power": 3000,
+      "counter": 1000,
+      "life": 0,
+      "attribute": "Strike",
+      "traits": "Supernovas / Straw Hat Crew",
+      "trigger": "",
+      "ban_status": "Unlimited",
+      "desc": "[기동: 메인] [턴당 1회] 레스트의 DON!! 카드를 2장까지 자신의 리더 또는 캐릭터 1장에 부여한다.",
+      "image_url": "",
+      "effect_parts": {
+        "condition": "기동: 메인 (턴당 1회)",
+        "cost": "",
+        "effect": "레스트 상태의 DON!! 카드를 최대 2장 재활용해 리더나 캐릭터에 부여한다."
+      }
+    },
+    {
+      "card_id": "ST01-012",
+      "name_kr": "몽키 D. 루피",
+      "name_en": "Monkey.D.Luffy",
+      "card_type": "Character",
+      "colors": ["Red"],
+      "cost": 5,
+      "power": 6000,
+      "counter": 0,
+      "life": 0,
+      "attribute": "Strike",
+      "traits": "Supernovas / Straw Hat Crew",
+      "trigger": "",
+      "ban_status": "Unlimited",
+      "desc": "[속공] (이 카드는 등장한 턴에 어택할 수 있다.) [DON!!×2] [어택 시] 이 캐릭터는 이 배틀 중 상대는 [블로커]를 발동할 수 없다.",
+      "image_url": "",
+      "effect_parts": {
+        "condition": "DON!!×2 이상 부여 및 어택 시",
+        "cost": "",
+        "effect": "속공으로 즉시 어택하며 상대의 [블로커] 발동을 봉쇄해 피니시를 낸다."
+      }
+    },
+    {
+      "card_id": "OP02-013",
+      "name_kr": "포트거스 D. 에이스",
+      "name_en": "Portgas.D.Ace",
+      "card_type": "Character",
+      "colors": ["Red"],
+      "cost": 7,
+      "power": 7000,
+      "counter": 0,
+      "life": 0,
+      "attribute": "Special",
+      "traits": "Whitebeard Pirates",
+      "trigger": "",
+      "ban_status": "Unlimited",
+      "desc": "[등장 시] 상대의 캐릭터를 2장까지 선택해 이 턴 중 파워 -3000. 자신의 리더가 {흰 수염 해적단} 특징이라면 이 캐릭터는 이 턴 중 [속공]을 얻는다.",
+      "image_url": "",
+      "effect_parts": {
+        "condition": "등장 시 (On Play)",
+        "cost": "",
+        "effect": "상대 캐릭터 2장의 파워를 -3000 감소시킨다."
+      }
+    },
+    {
+      "card_id": "OP02-004",
+      "name_kr": "에드워드 뉴게이트",
+      "name_en": "Edward.Newgate",
+      "card_type": "Character",
+      "colors": ["Red"],
+      "cost": 9,
+      "power": 10000,
+      "counter": 0,
+      "life": 0,
+      "attribute": "Special",
+      "traits": "The Four Emperors / Whitebeard Pirates",
+      "trigger": "",
+      "ban_status": "Unlimited",
+      "desc": "[등장 시] 이 효과 후 자신의 턴 종료시까지 자신의 리더는 파워 +2000. 또한 이 턴 중 자신의 라이프가 자신의 효과로 패에 들어가지 않는다.",
+      "image_url": "",
+      "effect_parts": {
+        "condition": "등장 시 (On Play)",
+        "cost": "",
+        "effect": "상대 턴 종료시까지 리더 파워 +2000으로 방어력을 극대화하는 9코스트 대형 피니셔."
+      }
+    },
+    {
+      "card_id": "OP09-004",
+      "name_kr": "샹크스",
+      "name_en": "Shanks",
+      "card_type": "Character",
+      "colors": ["Red"],
+      "cost": 10,
+      "power": 12000,
+      "counter": 0,
+      "life": 0,
+      "attribute": "Slash",
+      "traits": "The Four Emperors / Red-Haired Pirates",
+      "trigger": "",
+      "ban_status": "Unlimited",
+      "desc": "[속공] (이 카드는 등장한 턴에 어택할 수 있다.) [자신의 턴 중] 상대의 모든 캐릭터는 파워 -1000.",
+      "image_url": "",
+      "effect_parts": {
+        "condition": "필드 존재 중 자신의 턴",
+        "cost": "",
+        "effect": "속공 12000 파워로 즉시 어택하며 상대 모든 캐릭터 파워를 -1000 감소시킨다."
+      }
+    },
+    {
+      "card_id": "OP01-022",
+      "name_kr": "브룩",
+      "name_en": "Brook",
+      "card_type": "Character",
+      "colors": ["Red"],
+      "cost": 2,
+      "power": 3000,
+      "counter": 2000,
+      "life": 0,
+      "attribute": "Slash",
+      "traits": "Straw Hat Crew",
+      "trigger": "",
+      "ban_status": "Unlimited",
+      "desc": "[어택 시] 상대의 리더 또는 캐릭터를 1장까지 선택해 이 턴 중 파워 -2000. 이후 레스트의 DON!! 2장까지 내 리더나 캐릭터에 부여할 수 있다.",
+      "image_url": "",
+      "effect_parts": {
+        "condition": "어택 시 (When Attacking)",
+        "cost": "",
+        "effect": "상대 파워 -2000 및 레스트 DON!! 재활용 (+2000 카운터 보유)."
+      }
+    },
+    {
+      "card_id": "OP01-029",
+      "name_kr": "래디컬 빔",
+      "name_en": "Radical Beam!!",
+      "card_type": "Event",
+      "colors": ["Red"],
+      "cost": 1,
+      "power": 0,
+      "counter": 0,
+      "life": 0,
+      "attribute": "",
+      "traits": "Straw Hat Crew",
+      "trigger": "자신의 리더 또는 캐릭터 1장을 선택해 이 턴 중 파워 +1000.",
+      "ban_status": "Unlimited",
+      "desc": "[카운터] 자신의 리더 또는 캐릭터 1장을 선택해 이 배틀 중 파워 +2000. 자신의 라이프가 2장 이하라면 대신 파워 +4000.",
+      "image_url": "",
+      "effect_parts": {
+        "condition": "배틀의 카운터 스텝 (라이프 2장 이하 시 강화)",
+        "cost": "액티브 DON!! 1장 레스트",
+        "effect": "방어 캐릭터 또는 리더의 파워를 +2000(라이프 2장 이하 시 +4000) 올린다."
+      }
+    },
+    {
+      "card_id": "ST01-015",
+      "name_kr": "제트 피스톨",
+      "name_en": "Gum-Gum Jet Pistol",
+      "card_type": "Event",
+      "colors": ["Red"],
+      "cost": 4,
+      "power": 0,
+      "counter": 0,
+      "life": 0,
+      "attribute": "",
+      "traits": "Supernovas / Straw Hat Crew",
+      "trigger": "[트리거] 이 카드의 [메인] 효과를 발동한다.",
+      "ban_status": "Unlimited",
+      "desc": "[메인] 파워 6000 이하의 상대 캐릭터 1장을 K.O.한다. [트리거] 이 카드의 [메인] 효과를 발동한다.",
+      "image_url": "",
+      "effect_parts": {
+        "condition": "자신의 메인 페이즈 또는 라이프 트리거",
+        "cost": "액티브 DON!! 4장 레스트 (트리거는 무료)",
+        "effect": "파워 6000 이하의 상대 캐릭터 1장을 즉시 K.O.한다."
+      }
+    },
+    {
+      "card_id": "OP05-060",
+      "name_kr": "몽키 D. 루피",
+      "name_en": "Monkey.D.Luffy",
+      "card_type": "Leader",
+      "colors": ["Purple"],
+      "cost": 0,
+      "power": 5000,
+      "counter": 0,
+      "life": 5,
+      "attribute": "Strike",
+      "traits": "Straw Hat Crew",
+      "trigger": "",
+      "ban_status": "Unlimited",
+      "desc": "[기동: 메인] [턴당 1회] 자신의 라이프 위에서 1장을 패에 넣을 수 있다: 자신의 DON!!이 0장 이상 9장 이하라면 DON!! 덱에서 DON!! 카드 1장을 액티브 상태로 필드에 추가한다.",
+      "image_url": "",
+      "effect_parts": {
+        "condition": "기동: 메인 (턴당 1회)",
+        "cost": "라이프 위 1장을 패에 넣는다",
+        "effect": "DON!! 덱에서 DON!! 1장을 액티브로 가속해 고코스트 루피를 조기 전개한다."
+      }
+    },
+    {
+      "card_id": "OP05-119",
+      "name_kr": "몽키 D. 루피 (기어5)",
+      "name_en": "Monkey.D.Luffy",
+      "card_type": "Character",
+      "colors": ["Purple"],
+      "cost": 10,
+      "power": 12000,
+      "counter": 0,
+      "life": 0,
+      "attribute": "Strike",
+      "traits": "The Four Emperors / Straw Hat Crew",
+      "trigger": "",
+      "ban_status": "Unlimited",
+      "desc": "[등장 시] DON!! -10: 이 턴의 종료 후 자신은 추가 턴 1회를 얻는다. (자색 10코스트 피니셔)",
+      "image_url": "",
+      "effect_parts": {
+        "condition": "등장 시 (On Play)",
+        "cost": "필드의 DON!! 10장을 DON!! 덱으로 되돌린다",
+        "effect": "추가 턴을 1회 획득하여 연속 어택으로 게임을 끝낸다."
+      }
+    },
+    {
+      "card_id": "OP07-079",
+      "name_kr": "로브 루치",
+      "name_en": "Rob Lucci",
+      "card_type": "Leader",
+      "colors": ["Black"],
+      "cost": 0,
+      "power": 5000,
+      "counter": 0,
+      "life": 5,
+      "attribute": "Strike",
+      "traits": "CP0",
+      "trigger": "",
+      "ban_status": "Unlimited",
+      "desc": "[어택 시] 자신의 덱 위에서 2장을 트래시에 놓을 수 있다: 상대의 캐릭터 1장을 선택해 이 턴 중 코스트 -1.",
+      "image_url": "",
+      "effect_parts": {
+        "condition": "어택 시 (When Attacking)",
+        "cost": "덱 위 2장을 트래시에 놓는다",
+        "effect": "상대 캐릭터 1장의 코스트를 -1 낮추고 트래시 자원을 축적한다."
+      }
+    },
+    {
+      "card_id": "OP06-086",
+      "name_kr": "겟코 모리아",
+      "name_en": "Gecko Moria",
+      "card_type": "Character",
+      "colors": ["Black"],
+      "cost": 8,
+      "power": 9000,
+      "counter": 0,
+      "life": 0,
+      "attribute": "Special",
+      "traits": "The Seven Warlords of the Sea / Thriller Bark Pirates",
+      "trigger": "",
+      "ban_status": "Unlimited",
+      "desc": "[등장 시] 자신의 트래시에서 코스트 4 이하와 코스트 2 이하의 캐릭터를 각각 1장까지 선택해 1장은 액티브, 1장은 레스트 상태로 등장시킨다.",
+      "image_url": "",
+      "effect_parts": {
+        "condition": "등장 시 (On Play)",
+        "cost": "",
+        "effect": "트래시에서 코스트 4 이하 및 2 이하 캐릭터 최대 2장을 동시에 부활시킨다."
+      }
+    },
+    {
+      "card_id": "OP03-123",
+      "name_kr": "샬롯 카타쿠리",
+      "name_en": "Charlotte Katakuri",
+      "card_type": "Character",
+      "colors": ["Yellow"],
+      "cost": 8,
+      "power": 8000,
+      "counter": 0,
+      "life": 0,
+      "attribute": "Strike",
+      "traits": "Big Mom Pirates",
+      "trigger": "",
+      "ban_status": "Unlimited",
+      "desc": "[등장 시] 코스트 8 이하의 캐릭터 1장을 선택해 소유자의 라이프 위 또는 아래에 앞면/뒷면 규칙에 따라 놓는다.",
+      "image_url": "",
+      "effect_parts": {
+        "condition": "등장 시 (On Play)",
+        "cost": "",
+        "effect": "코스트 8 이하 캐릭터를 제거하거나 자신의 라이프를 회복한다."
+      }
+    },
+    {
+      "card_id": "OP02-117",
+      "name_kr": "사카즈키 (청흑 리더 - 금지)",
+      "name_en": "Sakazuki",
+      "card_type": "Leader",
+      "colors": ["Blue", "Black"],
+      "cost": 0,
+      "power": 5000,
+      "counter": 0,
+      "life": 4,
+      "attribute": "Special",
+      "traits": "Navy",
+      "trigger": "",
+      "ban_status": "Banned",
+      "desc": "[기동: 메인] [턴당 1회] 패 1장 트래시 → 1장 드로우. [어택 시] 상대 캐릭터 1장 코스트 -1. (금지 카드 지정)",
+      "image_url": "",
+      "effect_parts": {
+        "condition": "금지(Banned) 지정 리더",
+        "cost": "패 1장 트래시",
+        "effect": "공식 대회에서 사용이 금지된 청흑 사카즈키 리더."
+      }
+    }
+  ],
+  "rulings": [
+    {
+      "id": "op-ruling-01",
+      "title": "배틀 4단계 순서 및 동점 어택 성공 (공격자 ≥ 방어자)",
+      "source": "원피스 카드게임 종합 룰북 7-1",
+      "related_cards": ["롤로노아 조로", "래디컬 빔"],
+      "keywords": ["배틀", "동점", "카운터 스텝", "데미지 스텝"],
+      "question": "공격자 파워 5000과 방어자 파워 5000으로 동점일 때 어택이 성공하나요? 배틀은 어떤 순서로 진행되나요?",
+      "answer": "네, 어택이 성공합니다. 배틀은 ① 어택 스텝 → ② 블록 스텝(방어 측 블로커 선택) → ③ 카운터 스텝(방어 측 패 카운터/이벤트 사용) → ④ 데미지 스텝 순으로 진행되며, 데미지 스텝에서 공격 측 파워가 방어 측 파워 이상(>=)이면 어택이 성공합니다. 따라서 방어 측은 최소 +1000 이상 높여야 막을 수 있습니다."
+    },
+    {
+      "id": "op-ruling-02",
+      "title": "DON!! 카드 +1000 파워는 [자신의 턴 중]에만 적용",
+      "source": "원피스 카드게임 종합 룰북 6-5 & 카드 텍스트",
+      "related_cards": ["롤로노아 조로", "몽키 D. 루피"],
+      "keywords": ["DON!!", "돈", "자신의 턴", "방어"],
+      "question": "내 턴에 캐릭터나 리더에 DON!! 2장을 붙여 두었다면, 상대 턴에 공격받을 때도 +2000이 유지되나요?",
+      "answer": "아니요. DON!! 카드 1장당 +1000 파워 효과는 [자신의 턴 중(Your Turn)]에만 적용됩니다. 따라서 상대 턴에는 캐릭터나 리더에 DON!!이 붙어 있어도 방어 파워에 +1000이 더해지지 않습니다."
+    },
+    {
+      "id": "op-ruling-03",
+      "title": "선공·후공 1턴 어택 제한 및 선공 1턴 드로우/DON!! 수",
+      "source": "원피스 카드게임 종합 룰북 5-2",
+      "related_cards": ["롤로노아 조로"],
+      "keywords": ["선공 1턴", "어택 불가", "돈", "드로우"],
+      "question": "선공 1턴에 속공(Rush) 캐릭터를 내거나 리더로 공격할 수 있나요? 선공 1턴에 드로우도 하나요?",
+      "answer": "선공 플레이어와 후공 플레이어 모두 자신의 첫 번째 턴에는 어택할 수 없습니다([속공] 캐릭터도 1턴에는 어택 불가). 또한 선공 첫 번째 턴에는 드로우 페이즈에 카드를 뽑지 않으며 DON!!은 1장만 액티브로 추가됩니다(후공 1턴은 드로우 1장 + DON!! 2장)."
+    },
+    {
+      "id": "op-ruling-04",
+      "title": "[속공(Rush)] 키워드와 등장 턴 어택 규칙",
+      "source": "원피스 카드게임 종합 룰북 10-1",
+      "related_cards": ["롤로노아 조로", "몽키 D. 루피", "샹크스"],
+      "keywords": ["속공", "Rush", "등장 턴"],
+      "question": "일반 캐릭터는 등장한 턴에 어택할 수 없지만 [속공]이 있으면 바로 어택할 수 있나요?",
+      "answer": "네, [속공]을 가진 캐릭터는 필드에 등장한 턴에도 즉시 액티브 상태에서 어택을 선언할 수 있습니다. 단, 게임 규칙상 선공·후공 모두 각자의 첫 번째 턴 자체에는 어택이 금지되어 있으므로 2턴 이후부터 유효합니다."
+    },
+    {
+      "id": "op-ruling-05",
+      "title": "[블로커(Blocker)] 발동 조건 및 대상 변경 주의점",
+      "source": "원피스 카드게임 종합 룰북 7-1-2",
+      "related_cards": ["토니토니 쵸파", "몽키 D. 루피"],
+      "keywords": ["블로커", "Blocker", "레스트"],
+      "question": "블로커가 이미 레스트 상태일 때도 블록할 수 있나요? 블록하면 어택 대상이 어떻게 바뀌나요?",
+      "answer": "블로커는 액티브 상태일 때만 자신의 카드를 레스트하여 발동할 수 있으며, 1번의 어택당 블로커 1장만 사용할 수 있습니다. 블로커가 발동되면 어택 대상이 해당 블로커 캐릭터로 변경되며, 이후 카운터 스텝에서는 새 대상인 블로커의 파워를 기준으로 방어하게 됩니다."
+    },
+    {
+      "id": "op-ruling-06",
+      "title": "카운터 스텝 (캐릭터 패 카운터 vs 이벤트 카운터)",
+      "source": "원피스 카드게임 종합 룰북 7-1-3",
+      "related_cards": ["오타마", "상디", "래디컬 빔"],
+      "keywords": ["카운터", "2000카운터", "이벤트 카운터"],
+      "question": "카운터 스텝에 캐릭터 카드의 +2000 카운터와 이벤트 카드 [카운터]를 동시에 여러 장 쓸 수 있나요?",
+      "answer": "네, 가능합니다. 카운터 스텝 동안 방어 측은 패에서 카운터 값이 있는 캐릭터 카드를 원하는 만큼 트래시해 파워를 올릴 수 있고, 액티브 DON!!이 남아있다면 코스트를 지불하고 [카운터] 이벤트 카드도 함께 사용할 수 있습니다. 단, 카운터 값이 없는(0) 캐릭터는 패에서 버릴 수 없습니다."
+    },
+    {
+      "id": "op-ruling-07",
+      "title": "라이프 [트리거(Trigger)] · [더블 어택] · [배니시]",
+      "source": "원피스 카드게임 종합 룰북 7-1-4 & 10-1",
+      "related_cards": ["제트 피스톨", "래디컬 빔"],
+      "keywords": ["트리거", "더블 어택", "배니시", "라이프"],
+      "question": "[배니시]를 가진 어택이 라이프에 들어갈 때와 [더블 어택]이 들어갈 때 [트리거]는 어떻게 되나요?",
+      "answer": "[배니시]를 가진 카드의 어택으로 상대 리더에 데미지를 주면 라이프 카드는 패로 가지 않고 즉시 트래시되며 [트리거]를 발동할 수 없습니다. [더블 어택]은 라이프 1장씩 순차적으로 2장 데미지 처리하므로, 1장째가 패로 가면서 [트리거]를 발동해 해결한 뒤 2장째를 처리합니다."
+    },
+    {
+      "id": "op-ruling-08",
+      "title": "덱 구축 규정 (리더 1 + 메인 50 + DON!! 10, 색상 일치, 4장 상한)",
+      "source": "원피스 카드게임 종합 룰북 2-1",
+      "related_cards": ["롤로노아 조로", "사카즈키 (청흑 리더 - 금지)"],
+      "keywords": ["50장", "리더 색상", "4장 제한", "DON!! 10장"],
+      "question": "원피스 카드게임 덱 구축 시 메인 덱 매수와 리더 색상, 카드 매수 제한은 어떻게 되나요?",
+      "answer": "리더 카드 정확히 1장, 메인 덱 정확히 50장, DON!! 덱 정확히 10장으로 구성합니다. 메인 덱의 모든 카드는 리더가 가진 색상 중 하나 이상에 속해야 하며(예: 적색 단색 리더에는 적색 카드만 투입), 동일한 카드 번호(예: OP01-025)는 최대 4장까지 넣을 수 있습니다."
+    },
+    {
+      "id": "op-ruling-09",
+      "title": "코스트 감소 효과의 최소값(0)과 덱/트래시 회귀 시 초기화",
+      "source": "원피스 카드게임 공식 Q&A",
+      "related_cards": ["로브 루치", "겟코 모리아"],
+      "keywords": ["코스트 감소", "0", "K.O."],
+      "question": "상대 코스트 1 캐릭터에 코스트 -2 효과를 적용하면 코스트가 -1이 되나요?",
+      "answer": "아니요. 캐릭터의 코스트가 0 아래로 내려갈 경우 규칙상 최소값인 0으로 취급됩니다. 또한 필드의 캐릭터가 K.O.되거나 패/덱으로 이동해 영역이 바뀌면 적용되었던 코스트·파워 증감 효과는 모두 초기화됩니다."
+    },
+    {
+      "id": "op-ruling-10",
+      "title": "동시 유발 효과 해결 순서 (턴 플레이어 우선)",
+      "source": "원피스 카드게임 종합 룰북 8-6",
+      "related_cards": ["샹크스", "롤로노아 조로"],
+      "keywords": ["동시 유발", "턴 플레이어", "해결 순서"],
+      "question": "어택 시에 공격 측의 [어택 시] 효과와 방어 측의 '상대가 어택했을 때' 효과가 동시에 유발되면 어느 쪽이 먼저 처리되나요?",
+      "answer": "턴 플레이어(현재 자신의 턴을 진행 중인 공격 측)의 유발 효과가 모두 먼저 원하는 순서로 해결된 뒤, 비턴 플레이어(방어 측)의 유발 효과가 해결됩니다."
+    }
+  ]
+}

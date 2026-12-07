@@ -1,0 +1,516 @@
+{
+  "cards": [
+    {
+      "card_id": "sv03-026",
+      "name_kr": "파이리",
+      "name_en": "Charmander",
+      "supertype": "Pokémon",
+      "subtypes": ["Basic"],
+      "hp": 70,
+      "types": ["Fire"],
+      "regulation_mark": "G",
+      "legal_standard": "legal",
+      "legal_expanded": "legal",
+      "retreat_cost": 1,
+      "weakness": "Water ×2",
+      "desc": "[기술: 마구할퀴기 {R} 10] [기술: 불세례 {R}{R} 30] 이 포켓몬에게 붙어 있는 에너지를 1개 선택해서 트래시한다.",
+      "image_url": "",
+      "effect_parts": {
+        "ability": "",
+        "attack": "마구할퀴기 {R} 10 / 불세례 {R}{R} 30",
+        "effect": "리자몽 ex 2진화 라인의 기본 포켓몬."
+      }
+    },
+    {
+      "card_id": "sv03-027",
+      "name_kr": "리자드",
+      "name_en": "Charmeleon",
+      "supertype": "Pokémon",
+      "subtypes": ["Stage 1"],
+      "hp": 90,
+      "types": ["Fire"],
+      "regulation_mark": "G",
+      "legal_standard": "legal",
+      "legal_expanded": "legal",
+      "retreat_cost": 2,
+      "weakness": "Water ×2",
+      "desc": "[기술: 화염 20] [기술: 플레어 베일 {R}{R} 50] 이 포켓몬이 받는 상대 기술의 효과를 받지 않는다.",
+      "image_url": "",
+      "effect_parts": {
+        "ability": "",
+        "attack": "화염 20 / 플레어 베일 {R}{R} 50",
+        "effect": "파이리에서 진화하는 1진화 포켓몬."
+      }
+    },
+    {
+      "card_id": "sv03-125",
+      "name_kr": "리자몽 ex",
+      "name_en": "Charizard ex",
+      "supertype": "Pokémon",
+      "subtypes": ["Stage 2", "ex", "Tera"],
+      "hp": 330,
+      "types": ["Darkness"],
+      "regulation_mark": "G",
+      "legal_standard": "legal",
+      "legal_expanded": "legal",
+      "retreat_cost": 2,
+      "weakness": "Grass ×2",
+      "desc": "[테라스탈] 이 포켓몬은 벤치에 있는 한, 기술의 데미지를 받지 않는다. [특성: 연옥 지배] 자신의 차례에 이 카드를 패에서 꺼내서 진화시켰을 때, 1번 사용할 수 있다. 자신의 덱에서 기본 불꽃 에너지를 3장까지 선택해서 자신의 포켓몬에게 원하는 대로 붙인다. 그리고 덱을 섞는다. [기술: 버닝 다크 {R}{R} 180+] 상대가 이미 가져간 프라이즈의 장수 × 30 데미지를 추가한다.",
+      "image_url": "",
+      "effect_parts": {
+        "ability": "연옥 지배: 패에서 꺼내 진화시켰을 때 덱에서 기본 불꽃 에너지 최대 3장을 자신의 포켓몬에게 원하는 대로 붙인다.",
+        "attack": "버닝 다크 {R}{R} 180+ (상대가 가져간 프라이즈 × 30 추가 데미지)",
+        "effect": "테라스탈 규칙 적용: 벤치에 있을 때 기술의 데미지를 받지 않는다(단, 데미지 카운터 올리기 효과는 받음)."
+      }
+    },
+    {
+      "card_id": "sv03-162",
+      "name_kr": "구구",
+      "name_en": "Pidgey",
+      "supertype": "Pokémon",
+      "subtypes": ["Basic"],
+      "hp": 60,
+      "types": ["Colorless"],
+      "regulation_mark": "G",
+      "legal_standard": "legal",
+      "legal_expanded": "legal",
+      "retreat_cost": 1,
+      "weakness": "Lightning ×2",
+      "desc": "[기술: 동료 부르기 {C}] 자신의 덱에서 기본 포켓몬을 2장까지 선택해서 벤치로 내보낸다. [기술: 바람일으키기 {C}{C} 20]",
+      "image_url": "",
+      "effect_parts": {
+        "ability": "",
+        "attack": "동료 부르기 {C} (기본 포켓몬 최대 2장 벤치 전개)",
+        "effect": "피죤투 ex 진화 라인의 기본 포켓몬."
+      }
+    },
+    {
+      "card_id": "sv03-164",
+      "name_kr": "피죤투 ex",
+      "name_en": "Pidgeot ex",
+      "supertype": "Pokémon",
+      "subtypes": ["Stage 2", "ex"],
+      "hp": 280,
+      "types": ["Colorless"],
+      "regulation_mark": "G",
+      "legal_standard": "legal",
+      "legal_expanded": "legal",
+      "retreat_cost": 0,
+      "weakness": "Lightning ×2",
+      "desc": "[특성: 마하 서치] 자신의 차례에 1번 사용할 수 있다. 자신의 덱에서 원하는 카드를 1장 선택해서 패로 가져온다. 그리고 덱을 섞는다. 이 차례에 이미 다른 마하 서치를 사용했다면 이 특성은 사용할 수 없다. [기술: 휩쓸기 {C}{C} 120] 필드에 나와 있는 스타디움을 트래시할 수 있다.",
+      "image_url": "",
+      "effect_parts": {
+        "ability": "마하 서치: 턴당 1회 덱에서 원하는 카드 1장을 확정 서치(게임 내 마하 서치 턴당 1회 제한).",
+        "attack": "휩쓸기 {C}{C} 120 (스타디움 트래시 가능)",
+        "effect": "후퇴 비용 0의 핵심 2진화 시스템 포켓몬."
+      }
+    },
+    {
+      "card_id": "sv06-130",
+      "name_kr": "드래펄트 ex",
+      "name_en": "Dragapult ex",
+      "supertype": "Pokémon",
+      "subtypes": ["Stage 2", "ex", "Tera"],
+      "hp": 320,
+      "types": ["Dragon"],
+      "regulation_mark": "H",
+      "legal_standard": "legal",
+      "legal_expanded": "legal",
+      "retreat_cost": 1,
+      "weakness": "",
+      "desc": "[테라스탈] 이 포켓몬은 벤치에 있는 한, 기술의 데미지를 받지 않는다. [기술: 제트 헤드번 {C} 70] [기술: 팬텀 다이브 {R}{P} 200] 데미지 카운터 6개를 상대의 벤치 포켓몬에게 원하는 대로 올린다.",
+      "image_url": "",
+      "effect_parts": {
+        "ability": "",
+        "attack": "팬텀 다이브 {R}{P} 200 + 상대 벤치 포켓몬에게 데미지 카운터 6개 배분",
+        "effect": "데미지 카운터 올리기는 기술의 데미지가 아니므로 테라스탈 벤치 면역이나 약점·저항력을 무시하고 적용된다."
+      }
+    },
+    {
+      "card_id": "sv01-086",
+      "name_kr": "가디안 ex",
+      "name_en": "Gardevoir ex",
+      "supertype": "Pokémon",
+      "subtypes": ["Stage 2", "ex"],
+      "hp": 310,
+      "types": ["Psychic"],
+      "regulation_mark": "G",
+      "legal_standard": "legal",
+      "legal_expanded": "legal",
+      "retreat_cost": 2,
+      "weakness": "Darkness ×2",
+      "desc": "[특성: 사이코 엠브레이스] 자신의 차례에 몇 번이라도 사용할 수 있다. 자신의 트래시에서 기본 초 에너지를 1장 선택해서 자신의 초 포켓몬에게 붙인다. 그 뒤 에너지를 붙인 포켓몬에게 데미지 카운터를 2개 올린다. [기술: 미라클 포스 {P}{P}{C} 190] 이 포켓몬의 특수 상태를 모두 회복한다.",
+      "image_url": "",
+      "effect_parts": {
+        "ability": "사이코 엠브레이스: 트래시의 기본 초 에너지를 초 포켓몬에게 붙이고 데미지 카운터 2개(20)를 올린다(턴당 횟수 무제한).",
+        "attack": "미라클 포스 {P}{P}{C} 190",
+        "effect": "초 타입 덱의 대표 무한 에너지 가속 엔진."
+      }
+    },
+    {
+      "card_id": "sv06.5-038",
+      "name_kr": "키치키기스 ex",
+      "name_en": "Fezandipiti ex",
+      "supertype": "Pokémon",
+      "subtypes": ["Basic", "ex"],
+      "hp": 210,
+      "types": ["Darkness"],
+      "regulation_mark": "H",
+      "legal_standard": "legal",
+      "legal_expanded": "legal",
+      "retreat_cost": 1,
+      "weakness": "Fighting ×2",
+      "desc": "[특성: 뒤집힌 손] 상대의 이전 차례에 자신의 포켓몬이 기절했다면 자신의 차례에 1번 사용할 수 있다. 자신의 덱을 3장 뽑는다. (이 차례에 이미 다른 뒤집힌 손을 사용했다면 사용할 수 없다.) [기술: 크루얼 애로우 {C}{C}{C}] 상대 포켓몬 1마리에게 100 데미지.",
+      "image_url": "",
+      "effect_parts": {
+        "ability": "뒤집힌 손: 상대의 이전 차례에 내 포켓몬이 기절했을 때 3장 드로우.",
+        "attack": "크루얼 애로우 {C}{C}{C} (상대 포켓몬 1마리에 100 데미지)",
+        "effect": "모든 덱에 범용 투입되는 무색 기술 기반 복구 드로우 시스템 포켓몬."
+      }
+    },
+    {
+      "card_id": "sv06.5-020",
+      "name_kr": "야느와르몽",
+      "name_en": "Dusknoir",
+      "supertype": "Pokémon",
+      "subtypes": ["Stage 2"],
+      "hp": 160,
+      "types": ["Psychic"],
+      "regulation_mark": "H",
+      "legal_standard": "legal",
+      "legal_expanded": "legal",
+      "retreat_cost": 3,
+      "weakness": "Darkness ×2",
+      "desc": "[특성: 커스드 봄] 자신의 차례에 1번 사용할 수 있다. 상대 포켓몬 1마리에게 데미지 카운터를 13개 올린다. 그 뒤 이 포켓몬을 기절시킨다. [기술: 섀도 바인드 {P}{P}{C} 150]",
+      "image_url": "",
+      "effect_parts": {
+        "ability": "커스드 봄: 상대 포켓몬 1마리에 데미지 카운터 13개(130)를 올리고 스스로 기절한다(상대가 프라이즈 1장 획득).",
+        "attack": "섀도 바인드 {P}{P}{C} 150",
+        "effect": "의도적으로 프라이즈를 내어주어 리자몽 ex·카운터 캐처 조건을 능동적으로 활성화한다."
+      }
+    },
+    {
+      "card_id": "sv05-123",
+      "name_kr": "타켈라이코 ex",
+      "name_en": "Raging Bolt ex",
+      "supertype": "Pokémon",
+      "subtypes": ["Basic", "ex", "Ancient"],
+      "hp": 240,
+      "types": ["Dragon"],
+      "regulation_mark": "H",
+      "legal_standard": "legal",
+      "legal_expanded": "legal",
+      "retreat_cost": 3,
+      "weakness": "",
+      "desc": "[기술: 굉음 {C}] 패를 모두 트래시하고 덱을 6장 뽑는다. [기술: 극뢰 {L}{F} 70×] 자신의 필드의 포켓몬에게 붙어 있는 기본 에너지를 원하는 만큼 트래시하고, 그 장수 × 70 데미지를 준다.",
+      "image_url": "",
+      "effect_parts": {
+        "ability": "",
+        "attack": "극뢰 {L}{F} (필드 기본 에너지 트래시 장수 × 70 데미지)",
+        "effect": "오거폰 녹색의 가면 ex·올림 박사의 기백과 결합한 고화력 기본 어태커."
+      }
+    },
+    {
+      "card_id": "sv06-025",
+      "name_kr": "오거폰 녹색의 가면 ex",
+      "name_en": "Teal Mask Ogerpon ex",
+      "supertype": "Pokémon",
+      "subtypes": ["Basic", "ex", "Tera"],
+      "hp": 210,
+      "types": ["Grass"],
+      "regulation_mark": "H",
+      "legal_standard": "legal",
+      "legal_expanded": "legal",
+      "retreat_cost": 1,
+      "weakness": "Fire ×2",
+      "desc": "[테라스탈] 벤치에서 기술의 데미지를 받지 않는다. [특성: 녹색의 춤] 자신의 차례에 1번 사용할 수 있다. 자신의 패에서 기본 풀 에너지를 1장 선택해서 이 포켓몬에게 붙인다. 그 뒤 자신의 덱을 1장 뽑는다. [기술: 만엽 소나기 {G}{G}{G} 30+]",
+      "image_url": "",
+      "effect_parts": {
+        "ability": "녹색의 춤: 턴당 1회 패에서 기본 풀 에너지 1장을 자신에게 붙이고 1장 드로우.",
+        "attack": "만엽 소나기 {G}{G}{G} 30+",
+        "effect": "에너지 가속과 드로우를 동시에 제공하는 테라스탈 기본 포켓몬."
+      }
+    },
+    {
+      "card_id": "sv01-181",
+      "name_kr": "네스트볼",
+      "name_en": "Nest Ball",
+      "supertype": "Trainer",
+      "subtypes": ["Item"],
+      "hp": 0,
+      "types": [],
+      "regulation_mark": "G",
+      "legal_standard": "legal",
+      "legal_expanded": "legal",
+      "retreat_cost": 0,
+      "weakness": "",
+      "desc": "자신의 덱에서 기본 포켓몬을 1장 선택해서 벤치로 내보낸다. 그리고 덱을 섞는다.",
+      "image_url": "",
+      "effect_parts": {
+        "ability": "",
+        "attack": "",
+        "effect": "덱에서 기본 포켓몬 1장을 바로 벤치에 놓는 핵심 볼 서치 아이템(등장 시 특성 미발동 주의)."
+      }
+    },
+    {
+      "card_id": "sv01-196",
+      "name_kr": "하이퍼볼",
+      "name_en": "Ultra Ball",
+      "supertype": "Trainer",
+      "subtypes": ["Item"],
+      "hp": 0,
+      "types": [],
+      "regulation_mark": "G",
+      "legal_standard": "legal",
+      "legal_expanded": "legal",
+      "retreat_cost": 0,
+      "weakness": "",
+      "desc": "이 카드는 자신의 패를 2장 트래시하지 않으면 사용할 수 없다. 자신의 덱에서 포켓몬을 1장 선택해서 상대에게 보여주고 패로 가져온다. 그리고 덱을 섞는다.",
+      "image_url": "",
+      "effect_parts": {
+        "ability": "",
+        "attack": "",
+        "effect": "패 2장을 트래시하고 진화 포켓몬을 포함한 모든 포켓몬 1장을 서치한다."
+      }
+    },
+    {
+      "card_id": "sv01-191",
+      "name_kr": "이상한 사탕",
+      "name_en": "Rare Candy",
+      "supertype": "Trainer",
+      "subtypes": ["Item"],
+      "hp": 0,
+      "types": [],
+      "regulation_mark": "G",
+      "legal_standard": "legal",
+      "legal_expanded": "legal",
+      "retreat_cost": 0,
+      "weakness": "",
+      "desc": "자신의 필드의 기본 포켓몬을 1마리 선택한다. 그 포켓몬으로부터 진화하는 2진화 포켓몬을 자신의 패에서 1장 선택해서 그 포켓몬 위에 올려 진화시킨다. (자신의 첫 번째 차례 또는 이 차례에 내보낸 포켓몬에게는 사용할 수 없다.)",
+      "image_url": "",
+      "effect_parts": {
+        "ability": "",
+        "attack": "",
+        "effect": "1진화를 건너뛰고 기본 포켓몬을 2진화 포켓몬으로 즉시 진화시키는 아이템."
+      }
+    },
+    {
+      "card_id": "sv02-172",
+      "name_kr": "보스의 지령",
+      "name_en": "Boss's Orders",
+      "supertype": "Trainer",
+      "subtypes": ["Supporter"],
+      "hp": 0,
+      "types": [],
+      "regulation_mark": "G",
+      "legal_standard": "legal",
+      "legal_expanded": "legal",
+      "retreat_cost": 0,
+      "weakness": "",
+      "desc": "상대의 벤치 포켓몬을 1마리 선택해서 배틀 포켓몬과 교체한다. (서포트는 자신의 차례에 1장만 사용할 수 있다.)",
+      "image_url": "",
+      "effect_parts": {
+        "ability": "",
+        "attack": "",
+        "effect": "상대 벤치의 핵심 ex·시스템 포켓몬을 배틀필드로 끌어내 기절시키는 서포트."
+      }
+    },
+    {
+      "card_id": "sv02-185",
+      "name_kr": "모야모",
+      "name_en": "Iono",
+      "supertype": "Trainer",
+      "subtypes": ["Supporter"],
+      "hp": 0,
+      "types": [],
+      "regulation_mark": "G",
+      "legal_standard": "legal",
+      "legal_expanded": "legal",
+      "retreat_cost": 0,
+      "weakness": "",
+      "desc": "서로의 플레이어는 각각 자신의 패를 모두 뒷면으로 하여 섞고 덱의 아래로 되돌린다. 그 뒤 각각 자신의 남은 프라이즈의 장수만큼 덱을 뽑는다.",
+      "image_url": "",
+      "effect_parts": {
+        "ability": "",
+        "attack": "",
+        "effect": "초반 패 순환과 후반 상대 패 견제를 겸하는 핵심 드로우 서포트."
+      }
+    },
+    {
+      "card_id": "sv01-166",
+      "name_kr": "페퍼",
+      "name_en": "Arven",
+      "supertype": "Trainer",
+      "subtypes": ["Supporter"],
+      "hp": 0,
+      "types": [],
+      "regulation_mark": "G",
+      "legal_standard": "legal",
+      "legal_expanded": "legal",
+      "retreat_cost": 0,
+      "weakness": "",
+      "desc": "자신의 덱에서 아이템과 포켓몬의 도구를 각각 1장씩 선택해서 상대에게 보여주고 패로 가져온다. 그리고 덱을 섞는다.",
+      "image_url": "",
+      "effect_parts": {
+        "ability": "",
+        "attack": "",
+        "effect": "이상한 사탕·네스트볼·프라임 캐처와 도구를 동시에 서치하는 진화 덱 핵심 서포트."
+      }
+    },
+    {
+      "card_id": "sv06.5-061",
+      "name_kr": "밤의 들것",
+      "name_en": "Night Stretcher",
+      "supertype": "Trainer",
+      "subtypes": ["Item"],
+      "hp": 0,
+      "types": [],
+      "regulation_mark": "H",
+      "legal_standard": "legal",
+      "legal_expanded": "legal",
+      "retreat_cost": 0,
+      "weakness": "",
+      "desc": "자신의 트래시에서 포켓몬 또는 기본 에너지를 1장 선택해서 상대에게 보여주고 패로 가져온다.",
+      "image_url": "",
+      "effect_parts": {
+        "ability": "",
+        "attack": "",
+        "effect": "트래시에서 포켓몬이나 기본 에너지를 즉시 패로 회수하는 범용 아이템."
+      }
+    },
+    {
+      "card_id": "sv04-160",
+      "name_kr": "카운터 캐처",
+      "name_en": "Counter Catcher",
+      "supertype": "Trainer",
+      "subtypes": ["Item"],
+      "hp": 0,
+      "types": [],
+      "regulation_mark": "G",
+      "legal_standard": "legal",
+      "legal_expanded": "legal",
+      "retreat_cost": 0,
+      "weakness": "",
+      "desc": "이 카드는 자신의 남은 프라이즈의 장수가 상대의 남은 프라이즈의 장수보다 많을 때만 사용할 수 있다. 상대의 벤치 포켓몬을 1마리 선택해서 배틀 포켓몬과 교체한다.",
+      "image_url": "",
+      "effect_parts": {
+        "ability": "",
+        "attack": "",
+        "effect": "프라이즈 열세 시 서포트 권리를 소모하지 않고 벤치를 끌어내는 아이템."
+      }
+    },
+    {
+      "card_id": "sv05-157",
+      "name_kr": "프라임 캐처",
+      "name_en": "Prime Catcher",
+      "supertype": "Trainer",
+      "subtypes": ["Item", "ACE SPEC"],
+      "hp": 0,
+      "types": [],
+      "regulation_mark": "H",
+      "legal_standard": "legal",
+      "legal_expanded": "legal",
+      "retreat_cost": 0,
+      "weakness": "",
+      "desc": "[ACE SPEC 규칙: ACE SPEC 카드는 덱에 1장만 넣을 수 있다.] 상대의 벤치 포켓몬을 1마리 선택해서 배틀 포켓몬과 교체한다. 그 뒤 자신의 배틀 포켓몬을 벤치 포켓몬과 교체한다.",
+      "image_url": "",
+      "effect_parts": {
+        "ability": "",
+        "attack": "",
+        "effect": "서포트 권리를 쓰지 않는 ACE SPEC 양방향 교체 아이템(덱 전체 1장 제한)."
+      }
+    }
+  ],
+  "rulings": [
+    {
+      "id": "pkmn-ruling-01",
+      "title": "선공 첫 번째 차례 제한 (서포트·공격·진화 불가)",
+      "source": "포켓몬 카드 게임 공식 룰북",
+      "related_cards": ["페퍼", "이상한 사탕", "리자몽 ex"],
+      "keywords": ["선공 1턴", "서포트", "공격", "진화"],
+      "question": "선공 플레이어는 자신의 첫 번째 차례에 서포트 사용, 진화(이상한 사탕 포함), 기술 공격을 할 수 있나요?",
+      "answer": "아니요. 선공 플레이어의 첫 번째 차례에는 서포트를 사용할 수 없고, 기술로 공격할 수도 없으며, 그 턴에 필드에 낸 포켓몬을 진화시킬 수도 없습니다. (후공 첫 번째 차례에는 서포트와 공격이 가능하지만, 그 턴에 새로 낸 포켓몬의 진화는 역시 불가합니다.)"
+    },
+    {
+      "id": "pkmn-ruling-02",
+      "title": "ACE SPEC 덱 투입 제한 (종류 무관 덱 전체 1장)",
+      "source": "포켓몬 카드 게임 공식 룰",
+      "related_cards": ["프라임 캐처"],
+      "keywords": ["ACE SPEC", "에이스 스펙", "1장 제한"],
+      "question": "프라임 캐처와 언페어 스탬프처럼 서로 다른 이름의 ACE SPEC 카드를 한 덱에 각각 1장씩 넣을 수 있나요?",
+      "answer": "아니요. ACE SPEC 카드는 카드 이름이 다르더라도 덱 전체(60장)를 통틀어 단 1장만 투입할 수 있습니다."
+    },
+    {
+      "id": "pkmn-ruling-03",
+      "title": "테라스탈(Tera) 벤치 데미지 면역 vs 데미지 카운터 올리기",
+      "source": "포켓몬 TCG 스칼렛&바이올렛 공식 재정",
+      "related_cards": ["드래펄트 ex", "리자몽 ex", "오거폰 녹색의 가면 ex"],
+      "keywords": ["테라스탈", "벤치", "데미지 카운터", "팬텀 다이브"],
+      "question": "상대 벤치에 있는 테라스탈 리자몽 ex에게 드래펄트 ex의 '팬텀 다이브'로 데미지 카운터 6개를 올릴 수 있나요?",
+      "answer": "네, 올릴 수 있습니다. 테라스탈 규칙은 벤치에 있는 동안 기술의 '데미지(Damage)'만 막아주며, '데미지 카운터를 올린다'는 기술의 부가 효과는 데미지가 아니므로 테라스탈 벤치 포켓몬에게도 정상 적용됩니다."
+    },
+    {
+      "id": "pkmn-ruling-04",
+      "title": "이상한 사탕(Rare Candy) 사용 조건 및 진화 시 특성 발동",
+      "source": "포켓몬 카드 게임 공식 Q&A",
+      "related_cards": ["이상한 사탕", "리자몽 ex", "파이리"],
+      "keywords": ["이상한 사탕", "진화", "연옥 지배"],
+      "question": "이상한 사탕으로 파이리를 리자몽 ex로 바로 진화시키면 '패에서 꺼내서 진화시켰을 때' 특성 연옥 지배가 발동하나요?",
+      "answer": "네, 발동합니다. 이상한 사탕으로 패의 2진화 포켓몬을 기본 포켓몬 위에 올리는 것도 정식 진화로 취급되므로 리자몽 ex의 '연옥 지배'가 정상 발동합니다. 단, 자신의 첫 번째 차례이거나 그 턴에 새로 필드에 낸 파이리에게는 사용할 수 없습니다."
+    },
+    {
+      "id": "pkmn-ruling-05",
+      "title": "데미지 계산 순서 (약점 ×2 · 저항력 -30)",
+      "source": "포켓몬 카드 게임 공식 룰북",
+      "related_cards": ["리자몽 ex", "피죤투 ex"],
+      "keywords": ["약점", "저항력", "데미지 계산"],
+      "question": "기술의 데미지 증감 효과, 약점(×2), 저항력(-30)은 어떤 순서로 계산되나요?",
+      "answer": "공식 계산 순서는 ① 기술 자체의 추가 데미지 계산 → ② 공격 포켓몬에 걸린 효과 적용 → ③ 배틀 포켓몬의 약점(×2) 적용 → ④ 저항력(-30) 적용 → ⑤ 방어 포켓몬에 걸린 효과 적용 순입니다. 벤치 포켓몬은 약점과 저항력을 적용하지 않습니다."
+    },
+    {
+      "id": "pkmn-ruling-06",
+      "title": "네스트볼 vs 하이퍼볼 (등장 시 특성 발동 차이)",
+      "source": "포켓몬 카드 게임 공식 Q&A",
+      "related_cards": ["네스트볼", "하이퍼볼"],
+      "keywords": ["네스트볼", "패에서 벤치", "특성"],
+      "question": "네스트볼로 덱에서 벤치로 바로 내보낸 포켓몬의 '자신의 패에서 벤치로 내보냈을 때' 특성이 발동하나요?",
+      "answer": "발동하지 않습니다. 네스트볼은 덱에서 직접 벤치에 놓기 때문에 '패에서 벤치로 내보냈을 때' 조건을 만족하지 않습니다. 패에서 낼 때 발동하는 특성은 하이퍼볼 등으로 패에 가져온 뒤 손에서 직접 벤치에 내야 발동합니다."
+    },
+    {
+      "id": "pkmn-ruling-07",
+      "title": "턴당 1회 제한 액션 (서포트·에너지 부착·스타디움·후퇴)",
+      "source": "포켓몬 카드 게임 공식 룰북",
+      "related_cards": ["페퍼", "모야모", "보스의 지령"],
+      "keywords": ["서포트", "에너지 부착", "후퇴", "스타디움"],
+      "question": "한 턴에 서포트, 패에서의 에너지 부착, 스타디움, 후퇴는 각각 몇 번 할 수 있나요?",
+      "answer": "자신의 차례에 서포트 사용, 패에서 손으로 에너지 1장 부착, 스타디움 1장 내기, 배틀 포켓몬 후퇴는 각각 1턴에 1회만 가능합니다. 단, 특성(예: 연옥 지배, 녹색의 춤)이나 트레이너스 효과로 붙이는 에너지는 턴당 1회 수동 부착과 별도로 허용됩니다."
+    },
+    {
+      "id": "pkmn-ruling-08",
+      "title": "야느와르몽 '커스드 봄' 자폭 기절과 키치키기스 ex '뒤집힌 손'",
+      "source": "포켓몬 TCG 스칼렛&바이올렛 공식 재정",
+      "related_cards": ["야느와르몽", "키치키기스 ex", "리자몽 ex"],
+      "keywords": ["야느와르몽", "키치키기스 ex", "기절", "프라이즈"],
+      "question": "내 턴에 내 야느와르몽의 특성 '커스드 봄'으로 상대 포켓몬을 기절시키고 야느와르몽도 기절하면 누가 키치키기스 ex '뒤집힌 손'을 쓸 수 있나요?",
+      "answer": "커스드 봄으로 상대 포켓몬이 기절했다면 상대의 다음 차례에 상대가 키치키기스 ex의 '뒤집힌 손'을 쓸 수 있습니다. 반면 자신의 차례에 자기 특성으로 기절한 야느와르몽은 '상대의 이전 차례에 자신의 포켓몬이 기절'한 것이 아니므로 내 턴에 내가 뒤집힌 손을 쓸 수는 없습니다."
+    },
+    {
+      "id": "pkmn-ruling-09",
+      "title": "스탠다드 포맷 레귤레이션 마크 및 재록 카드 사용 규칙",
+      "source": "포켓몬 카드 게임 플로어 룰",
+      "related_cards": ["이상한 사탕", "하이퍼볼", "네스트볼"],
+      "keywords": ["레귤레이션", "스탠다드", "재록"],
+      "question": "과거 레귤레이션(예: D/E/F) 버전의 '이상한 사탕'이나 '하이퍼볼' 실물 카드를 현재 스탠다드 대회에서 쓸 수 있나요?",
+      "answer": "네, 사용할 수 있습니다. 현재 스탠다드 유효 레귤레이션 마크(G·H·I 등)로 동일 명칭·동일 텍스트의 카드가 재록되어 있다면, 과거 세트의 동일 이름 카드도 최신 텍스트 기준으로 스탠다드에서 사용 가능합니다."
+    },
+    {
+      "id": "pkmn-ruling-10",
+      "title": "프라임 캐처 해결 시 자신의 포켓몬 교체 여부",
+      "source": "포켓몬 TCG 공식 Q&A",
+      "related_cards": ["프라임 캐처", "카운터 캐처"],
+      "keywords": ["프라임 캐처", "교체", "벤치"],
+      "question": "자신의 벤치에 포켓몬이 1마리도 없을 때도 프라임 캐처를 발동할 수 있나요?",
+      "answer": "네, 발동할 수 있습니다. 상대 벤치 포켓몬을 배틀 포켓몬과 교체하는 첫 번째 효과가 가능하면 발동할 수 있으며, 자신의 벤치에 포켓몬이 없다면 내 배틀 포켓몬 교체 부분만 생략됩니다. 반대로 상대 벤치에 포켓몬이 0마리면 프라임 캐처·보스의 지령·카운터 캐처 모두 발동할 수 없습니다."
+    }
+  ]
+}

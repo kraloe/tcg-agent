@@ -1,0 +1,98 @@
+[
+  {
+    "id": "op-slang-01",
+    "category": "slang_rewrite",
+    "question": "적색 조로 덱에 들어가는 속공 캐릭터와 2000카운터 카드 추천해줘",
+    "expected_route": "vectorstore",
+    "expected_keywords": ["롤로노아 조로", "오타마", "상디"],
+    "expect_fallback": false
+  },
+  {
+    "id": "op-slang-02",
+    "category": "slang_rewrite",
+    "question": "흑색 덱에서 트래시 부활과 코스트 감소로 상대 캐릭터 KO 연계하는 카드 알려줘",
+    "expected_route": "vectorstore",
+    "expected_keywords": ["겟코 모리아", "로브 루치"],
+    "expect_fallback": false
+  },
+  {
+    "id": "op-slang-03",
+    "category": "slang_rewrite",
+    "question": "밀짚모자 일당 서처와 라이프 2장 이하일 때 +4000 되는 이벤트 카운터 알려줘",
+    "expected_route": "vectorstore",
+    "expected_keywords": ["나미", "래디컬 빔"],
+    "expect_fallback": false
+  },
+  {
+    "id": "op-ruling-01",
+    "category": "ruling_exact",
+    "question": "원피스 카드게임에서 동점 어택 판정과 상대 턴에 캐릭터에 붙어 있는 돈!!(DON!!) +1000 적용 여부를 알려줘",
+    "expected_route": "vectorstore",
+    "expected_keywords": ["동점", "자신의 턴"],
+    "expect_fallback": false
+  },
+  {
+    "id": "op-ruling-02",
+    "category": "ruling_exact",
+    "question": "선공 첫 번째 턴에 속공(Rush) 캐릭터를 내거나 리더로 어택할 수 있나요?",
+    "expected_route": "vectorstore",
+    "expected_keywords": ["첫 번째 턴", "불가"],
+    "expect_fallback": false
+  },
+  {
+    "id": "op-ruling-03",
+    "category": "ruling_exact",
+    "question": "[배니시]를 가진 어택이 상대 라이프에 들어가면 [트리거]가 발동하나요?",
+    "expected_route": "vectorstore",
+    "expected_keywords": ["트래시", "트리거"],
+    "expect_fallback": false
+  },
+  {
+    "id": "op-meta-01",
+    "category": "live_meta",
+    "question": "최근 원피스 카드게임 대회 티어 덱과 금지 카드 동향 알려줘",
+    "expected_route": "web_search",
+    "expected_keywords": ["원피스", "금지"],
+    "expect_fallback": false
+  },
+  {
+    "id": "op-meta-02",
+    "category": "live_meta",
+    "question": "최근 원피스 카드게임 메타에서 샹크스·조로 채용 추세와 배틀 동점 룰 주의점 알려줘",
+    "expected_route": "hybrid",
+    "expected_keywords": ["샹크스", "조로", "동점"],
+    "expect_fallback": false
+  },
+  {
+    "id": "op-meta-03",
+    "category": "live_meta",
+    "question": "원피스 카드게임 최신 부스터팩 메타 리더 순위 알려줘",
+    "expected_route": "web_search",
+    "expected_keywords": ["리더"],
+    "expect_fallback": false
+  },
+  {
+    "id": "op-ood-01",
+    "category": "out_of_domain",
+    "question": "유희왕 하루 우라라에 무덤의 지명자 체인 판정 알려줘",
+    "expected_route": "out_of_domain",
+    "expected_keywords": [],
+    "expect_fallback": true
+  },
+  {
+    "id": "op-ood-02",
+    "category": "out_of_domain",
+    "question": "매직 더 개더링 Lightning Bolt 스택 LIFO 판정 알려줘",
+    "expected_route": "out_of_domain",
+    "expected_keywords": [],
+    "expect_fallback": true
+  },
+  {
+    "id": "op-ood-03",
+    "category": "out_of_domain",
+    "question": "포켓몬 카드 리자몽 ex 사탕 진화 시너지 알려줘",
+    "expected_route": "out_of_domain",
+    "expected_keywords": [],
+    "expect_fallback": true
+  }
+]

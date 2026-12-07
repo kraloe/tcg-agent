@@ -1,0 +1,14 @@
+.venv/
+venv/
+.git/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+.streamlit/secrets.toml
+data/chroma_db/
+data/traces/
+data/eval/latest_report.json
+data/eval/*/latest_report.json
+data/eval/history/
+data/eval/*/history/

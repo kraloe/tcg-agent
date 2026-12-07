@@ -4,6 +4,10 @@ from typing import Any, Callable
 
 from langchain_core.documents import Document
 
+from src.observability.logging_config import get_logger
+
+logger = get_logger(__name__)
+
 
 class WebSearchClient:
     """Real-time tournament & metagame web search wrapper (Tavily with free DDGS fallback)."""
@@ -35,7 +39,13 @@ class WebSearchClient:
             if self.tavily_api_key:
                 return self._search_tavily(clean_query, limit)
             return self._search_ddgs(clean_query, limit)
-        except Exception:
+        except Exception as exc:
+            logger.warning(
+                "Web search failed (%s) for query=%r: %s",
+                self.provider_name,
+                clean_query,
+                exc,
+            )
             return []
 
     def _search_tavily(self, query: str, limit: int) -> list[Document]:

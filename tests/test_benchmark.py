@@ -172,3 +172,56 @@ def test_evaluate_and_compare_stage1_vs_stage2_vs_stage3(tmp_path: Path) -> None
 
     md = format_markdown_table(summaries)
     assert "Stage 1" in md and "Stage 2" in md and "Stage 3" in md
+
+
+def test_benchmark_answer_only_scoring_and_llm_judge(tmp_path: Path) -> None:
+    from dataclasses import dataclass
+
+    from src.evaluation.benchmark import EvalCase, JudgeScore
+
+    @dataclass
+    class _JudgeLLM:
+        def with_structured_output(self, _schema: type) -> _JudgeLLM:
+            return self
+
+        def invoke(self, _messages: list) -> JudgeScore:
+            return JudgeScore(
+                faithfulness=0.9,
+                relevancy=0.8,
+                ruling_accuracy=1.0,
+                critique="근거에 충실함",
+            )
+
+    class _LeakageGraph:
+        def invoke(self, initial_state: dict[str, Any], config: dict[str, Any] | None = None) -> dict[str, Any]:
+            # Retrieved doc has keywords, but generation omitted them!
+            return {
+                **initial_state,
+                "generation": "일반적인 설명만 출력했습니다.",
+                "documents": [Document(page_content="무덤의 지명자 죽은 자의 소생")],
+                "insufficient_evidence": False,
+                "retry_count": 0,
+                "steps": [{"node": "retrieve"}, {"node": "generate"}],
+            }
+
+    case = EvalCase(
+        id="leak-01",
+        category="slang_rewrite",
+        question="패트랩 케어 카드",
+        expected_route="vectorstore",
+        expected_keywords=["무덤의 지명자", "죽은 자의 소생"],
+        expect_fallback=False,
+    )
+    results = evaluate_stage(
+        stage=2,
+        cases=[case],
+        graph=_LeakageGraph(),
+        judge_llm=_JudgeLLM(),
+    )
+    assert len(results) == 1
+    res = results[0]
+    assert res.keyword_hit_rate == 0.0
+    assert res.retrieval_keyword_hit_rate == 1.0
+    assert res.passed is False
+    assert res.judge_overall == 0.9
+    assert res.judge_critique == "근거에 충실함"

@@ -3,8 +3,14 @@
 .streamlit/secrets.toml
 data/chroma_db/
 data/raw/ygoprodeck_cards.json
+data/raw/mtg/scryfall_cards.json
+data/raw/pokemon/tcgdex_cards.json
+data/raw/onepiece/optcg_cards.json
 data/traces/
 data/eval/latest_report.json
+data/eval/*/latest_report.json
+data/eval/history/
+data/eval/*/history/
 __pycache__/
 *.pyc
 .pytest_cache/

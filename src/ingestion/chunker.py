@@ -66,15 +66,22 @@ def chunk_card(card: dict[str, Any]) -> list[Document]:
     ban_ocg = str(card.get("ban_ocg") or "Unlimited").strip()
     ban_tcg = str(card.get("ban_tcg") or "Unlimited").strip()
     desc = str(card.get("desc") or "").strip()
+    image_url = str(card.get("image_url") or "").strip()
 
     base_meta = {
         "source_type": "card",
         "card_name": display_name,
         "card_name_en": name_en,
         "card_type": card_type,
+        "race": race,
+        "attribute": attribute,
+        "level": level,
+        "atk": atk,
+        "def": defense,
         "archetype": archetype,
         "ban_ocg": ban_ocg,
         "ban_tcg": ban_tcg,
+        "image_url": image_url,
     }
 
     stat_parts = [f"종류: {card_type}"]
@@ -192,12 +199,13 @@ def load_and_chunk_all(raw_dir: Path) -> tuple[list[Document], dict[str, int]]:
     seed_cards: list[dict[str, Any]] = seed_data.get("cards", [])
     seed_rulings: list[dict[str, Any]] = seed_data.get("rulings", [])
 
-    merged_cards = list(seed_cards)
-    seen_en_names = {
-        str(card.get("name_en") or "").strip().lower()
-        for card in seed_cards
+    merged_cards = [dict(card) for card in seed_cards]
+    seed_by_en = {
+        str(card.get("name_en") or "").strip().lower(): card
+        for card in merged_cards
         if card.get("name_en")
     }
+    seen_en_names = set(seed_by_en.keys())
 
     ygo_path = raw_dir / "ygoprodeck_cards.json"
     api_added_count = 0
@@ -207,6 +215,12 @@ def load_and_chunk_all(raw_dir: Path) -> tuple[list[Document], dict[str, int]]:
         for card in ygo_data.get("cards", []):
             name_en_key = str(card.get("name_en") or "").strip().lower()
             if name_en_key and name_en_key in seen_en_names:
+                existing = seed_by_en.get(name_en_key)
+                if existing is not None:
+                    if not existing.get("image_url") and card.get("image_url"):
+                        existing["image_url"] = str(card["image_url"]).strip()
+                    if not existing.get("archetype") and card.get("archetype"):
+                        existing["archetype"] = str(card["archetype"]).strip()
                 continue
             if name_en_key:
                 seen_en_names.add(name_en_key)

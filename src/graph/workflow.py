@@ -1,10 +1,11 @@
 from __future__ import annotations
 
-from typing import Any, Literal
+from typing import TYPE_CHECKING, Any, Literal
 
 from langgraph.graph import END, START, StateGraph
 
 from src.graph.nodes import (
+    CardLookupFn,
     RetrieverFn,
     WebSearchFn,
     make_fallback_node,
@@ -18,12 +19,19 @@ from src.graph.nodes import (
 )
 from src.graph.state import TCGState
 
+if TYPE_CHECKING:
+    from src.games.base import GameProfile
 
-def build_stage1_graph(retriever_fn: RetrieverFn, llm: Any):
+
+def build_stage1_graph(
+    retriever_fn: RetrieverFn,
+    llm: Any,
+    game_profile: GameProfile | None = None,
+):
     """Compile the Stage 1 linear RAG graph: START -> retrieve -> generate -> END."""
     builder = StateGraph(TCGState)
     builder.add_node("retrieve", make_retrieve_node(retriever_fn))
-    builder.add_node("generate", make_generate_node(llm))
+    builder.add_node("generate", make_generate_node(llm, game_profile=game_profile))
 
     builder.add_edge(START, "retrieve")
     builder.add_edge("retrieve", "generate")
@@ -45,14 +53,20 @@ def build_stage2_graph(
     llm: Any,
     grader_llm: Any | None = None,
     rewriter_llm: Any | None = None,
+    card_lookup_fn: CardLookupFn | None = None,
+    extra_glossary: dict[str, str] | None = None,
+    game_profile: GameProfile | None = None,
 ):
     """Compile the Stage 2 Agentic RAG graph with Grader + Rewrite cycle and safe fallback."""
     builder = StateGraph(TCGState)
-    builder.add_node("retrieve", make_retrieve_node(retriever_fn))
-    builder.add_node("grade_documents", make_grade_documents_node(grader_llm or llm))
-    builder.add_node("rewrite", make_rewrite_query_node(rewriter_llm or llm))
-    builder.add_node("generate", make_generate_node(llm))
-    builder.add_node("fallback", make_fallback_node())
+    builder.add_node("retrieve", make_retrieve_node(retriever_fn, card_lookup_fn=card_lookup_fn))
+    builder.add_node("grade_documents", make_grade_documents_node(grader_llm or llm, game_profile=game_profile))
+    builder.add_node(
+        "rewrite",
+        make_rewrite_query_node(rewriter_llm or llm, extra_glossary=extra_glossary, game_profile=game_profile),
+    )
+    builder.add_node("generate", make_generate_node(llm, game_profile=game_profile))
+    builder.add_node("fallback", make_fallback_node(game_profile=game_profile))
 
     builder.add_edge(START, "retrieve")
     builder.add_edge("retrieve", "grade_documents")
@@ -71,9 +85,11 @@ def build_stage2_graph(
     return builder.compile()
 
 
-def route_after_router(state: TCGState) -> Literal["retrieve", "web_search", "hybrid_retrieve"]:
-    """Select retrieval tool node based on Router decision."""
+def route_after_router(state: TCGState) -> Literal["retrieve", "web_search", "hybrid_retrieve", "fallback"]:
+    """Select retrieval tool node or OOD fast-exit based on Router decision."""
     route = state.get("route", "vectorstore")
+    if route == "out_of_domain":
+        return "fallback"
     if route == "web_search":
         return "web_search"
     if route == "hybrid":
@@ -83,7 +99,12 @@ def route_after_router(state: TCGState) -> Literal["retrieve", "web_search", "hy
 
 def route_after_rewrite(state: TCGState) -> Literal["retrieve", "web_search", "hybrid_retrieve"]:
     """Return to the currently routed retrieval tool after query rewriting."""
-    return route_after_router(state)
+    route = state.get("route", "vectorstore")
+    if route == "web_search":
+        return "web_search"
+    if route == "hybrid":
+        return "hybrid_retrieve"
+    return "retrieve"
 
 
 def build_stage3_graph(
@@ -93,17 +114,26 @@ def build_stage3_graph(
     router_llm: Any | None = None,
     grader_llm: Any | None = None,
     rewriter_llm: Any | None = None,
+    card_lookup_fn: CardLookupFn | None = None,
+    extra_glossary: dict[str, str] | None = None,
+    game_profile: GameProfile | None = None,
 ):
     """Compile the Stage 3 Multi-Tool Agentic RAG graph with Router, Vector/Web/Hybrid, Grader, and Rewrite."""
     builder = StateGraph(TCGState)
-    builder.add_node("route_query", make_route_query_node(router_llm or llm))
-    builder.add_node("retrieve", make_retrieve_node(retriever_fn))
+    builder.add_node("route_query", make_route_query_node(router_llm or llm, game_profile=game_profile))
+    builder.add_node("retrieve", make_retrieve_node(retriever_fn, card_lookup_fn=card_lookup_fn))
     builder.add_node("web_search", make_web_search_node(web_search_fn))
-    builder.add_node("hybrid_retrieve", make_hybrid_retrieve_node(retriever_fn, web_search_fn))
-    builder.add_node("grade_documents", make_grade_documents_node(grader_llm or llm))
-    builder.add_node("rewrite", make_rewrite_query_node(rewriter_llm or llm))
-    builder.add_node("generate", make_generate_node(llm))
-    builder.add_node("fallback", make_fallback_node())
+    builder.add_node(
+        "hybrid_retrieve",
+        make_hybrid_retrieve_node(retriever_fn, web_search_fn, card_lookup_fn=card_lookup_fn),
+    )
+    builder.add_node("grade_documents", make_grade_documents_node(grader_llm or llm, game_profile=game_profile))
+    builder.add_node(
+        "rewrite",
+        make_rewrite_query_node(rewriter_llm or llm, extra_glossary=extra_glossary, game_profile=game_profile),
+    )
+    builder.add_node("generate", make_generate_node(llm, game_profile=game_profile))
+    builder.add_node("fallback", make_fallback_node(game_profile=game_profile))
 
     builder.add_edge(START, "route_query")
     builder.add_conditional_edges(
@@ -113,6 +143,7 @@ def build_stage3_graph(
             "retrieve": "retrieve",
             "web_search": "web_search",
             "hybrid_retrieve": "hybrid_retrieve",
+            "fallback": "fallback",
         },
     )
     builder.add_edge("retrieve", "grade_documents")
